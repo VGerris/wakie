@@ -82,22 +82,9 @@ export function AlarmProvider({ children }: { children: React.ReactNode }) {
         lastFiredAlarmIdRef.current = null;
       });
 
-      // AppState listener to detect when app comes to foreground
-      // This catches alarms that fired while the app was in the background
-      const appStateSub = AppState.addEventListener('change', async (nextAppState) => {
-        if (nextAppState === 'active' && !isAlarmFiring) {
-          // Check if an alarm was firing while in background
-          const firingState = await AsyncStorage.getItem('@calarm_is_alarm_firing');
-          if (firingState === 'true') {
-            setIsAlarmFiring(true);
-          }
-        }
-      });
-
       return () => {
         triggeredSub?.remove();
         dismissedSub?.remove();
-        appStateSub?.remove();
       };
     }
 
