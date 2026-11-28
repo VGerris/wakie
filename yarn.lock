@@ -2225,14 +2225,14 @@ __metadata:
 
 "@vgerris/expo-alarm@file:../expo-alarm::locator=calarm%40workspace%3A.":
   version: 0.1.6
-  resolution: "@vgerris/expo-alarm@file:../expo-alarm#../expo-alarm::hash=974571&locator=calarm%40workspace%3A."
+  resolution: "@vgerris/expo-alarm@file:../expo-alarm#../expo-alarm::hash=420bbc&locator=calarm%40workspace%3A."
   dependencies:
     typescript: "npm:^5.9.2"
   peerDependencies:
     expo: "*"
     react: "*"
     react-native: "*"
-  checksum: 10c0/efbd425fc001c5fe6ee91e2547f540432ed98f4742c911cc96ced82f71602dacab24abf3df877ff1d0cf48e6ac65ef435fc5ee864d5b3a78d212595bd8dd1d95
+  checksum: 10c0/cbc186f4a2ce38784c397d491a83cfb0b7ac87a6bbff553646f5ba66a713e3cd59897b69ef94cf039d7eb61df27142db504f35621184adca5faaa5f7f3c18142
   languageName: node
   linkType: hard
 
