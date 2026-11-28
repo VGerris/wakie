@@ -61,7 +61,8 @@
             "./assets/sounds/alarm.caf"
           ]
         }
-      ]
+      ],
+      "./plugins/withPodDeploymentTargetClamp"
     ],
     "extra": {
       "eas": {
